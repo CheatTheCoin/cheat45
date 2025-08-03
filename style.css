@@ -1,0 +1,16 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #111;
+  color: white;
+  text-align: center;
+}
+.asset {
+  background: #222;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+}
+.price { font-size: 20px; }
+.change { font-size: 16px; }
